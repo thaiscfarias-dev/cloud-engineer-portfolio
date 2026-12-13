@@ -1,5 +1,5 @@
 locals {
-  bucket_name = "${var.project_name}-${random_id.bucket_suffix.hex}"
+  bucket_name  = "${var.project_name}-${random_id.bucket_suffix.hex}"
   s3_origin_id = "portfolio-s3-origin"
 }
 
